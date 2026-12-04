@@ -1,6 +1,6 @@
 {
   "name": "dist-it",
-  "version": "4.0.0",
+  "version": "4.0.1",
   "description": "Generate minified bundles from modular inputs using Browserify.",
   "main": "lib/index.js",
   "bin": {
